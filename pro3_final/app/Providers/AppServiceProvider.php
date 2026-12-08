@@ -22,5 +22,9 @@ class AppServiceProvider extends ServiceProvider
     {
         // Allow mass assignment on Eloquent models (we validate all inputs in controllers)
         Model::unguard();
+
+        if (! $this->app->runningInConsole() && ! file_exists(public_path('storage'))) {
+            @symlink(storage_path('app/public'), public_path('storage'));
+        }
     }
 }
