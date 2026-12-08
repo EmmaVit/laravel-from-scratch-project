@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 32" fill="none">
+  <rect width="32" height="32" rx="8" fill="#10b981" fill-opacity="0.15" stroke="#10b981" stroke-width="1.5"/>
+  <path d="M16 7a6 6 0 0 0-3.8 10.64c.5.42.8 1.03.8 1.68V20a1 1 0 0 0 1 1h4a1 1 0 0 0 1-1v-.68c0-.65.3-1.26.8-1.68A6 6 0 0 0 16 7Zm-2 16h4m-3 2.5h2" stroke="#10b981" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="42" y="22" fill="#f3f4f6" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="700" letter-spacing="-0.02em">idea</text>
+</svg>
