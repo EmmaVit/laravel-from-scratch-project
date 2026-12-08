@@ -34,7 +34,7 @@ A collection of hands-on PHP exercises, a custom vanilla PHP router, and progres
 ## Getting Started (`pro3_final`)
 
 ### Prerequisites
-- **PHP** >= 8.3
+- **PHP** >= 8.4
 - **Composer**
 - **Node.js** & **npm**
 
